@@ -1,8 +1,8 @@
-# Openstack Exporter
+# OpenStack Exporter
 
 [![RPM builds for EL8, EL9 and EL10](https://github.com/cloudox-org/openstack_exporter/actions/workflows/rpm-build.yml/badge.svg?branch=main)](https://github.com/cloudox-org/openstack_exporter/actions/workflows/rpm-build.yml)
 
-Openstack Exporter RPM builds for EL8,EL9 and EL10
+OpenStack Exporter RPM builds for EL8, EL9 and EL10
 
 RPM repo available here:
 
