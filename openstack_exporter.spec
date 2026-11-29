@@ -4,8 +4,8 @@
 
 Name: openstack_exporter
 Version: 1.7.0
-Release: 1%{?dist}
-Summary: Prometheus exporter for OpenStack metrics.
+Release: 2%{?dist}
+Summary: Prometheus exporter for OpenStack metrics
 License: MIT
 URL:     https://github.com/openstack-exporter/openstack-exporter
 
@@ -58,5 +58,8 @@ exit 0
 %config(noreplace) %attr(640, -, %{group})%{_sysconfdir}/prometheus/%{name}_clouds.yaml
 
 %changelog
-* Sat Apr 18 2026 Ivan Garcia <igarcia@cloudox.org> - 1.7.0
+* Sat Nov 28 2026 Ivan Garcia <igarcia@cloudox.org> - 1.7.0-2
+- Publish RPMs as GitHub release assets instead of copying them over SSH
+- Fix spec typos and normalize summary/changelog
+* Sat Apr 18 2026 Ivan Garcia <igarcia@cloudox.org> - 1.7.0-1
 - Initial packaging for the 1.7.0 branch
